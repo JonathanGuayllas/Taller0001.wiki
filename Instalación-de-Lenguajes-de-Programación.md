@@ -47,7 +47,7 @@
 
 **5.** Seleccionamos en el primer recuadro donde se instalara el programa, en el segundo recuadro seleccionamos la versión de java deseada en caso de tener varias y en caso de que no aparezca ninguna se debería reinstalar Java
 
-![NetBeans recuadros de instalación ](https://github.com/JonathanGuayllas/Taller0001/blob/main/Ne5.png?raw=true)
+![NetBeans recuadros de instalación ](https://github.com/JonathanGuayllas/Taller0001/blob/main/Net5.png?raw=true)
 
 **6.** Se recomienda deseleccionar la casilla **Check for Updates**, para continuar la instalación damos click en **Install**
 
@@ -55,7 +55,7 @@
 
 **7.** La instalación se iniciara automáticamente
 
-![Instalación NetBeans](https://github.com/JonathanGuayllas/Taller0001/blob/main/Net%207.png?raw=true)
+![Instalación NetBeans](https://github.com/JonathanGuayllas/Taller0001/blob/main/Net7.png?raw=true)
 
 **8.** Y finalizamos la instalación dando click en **Finish**
 
