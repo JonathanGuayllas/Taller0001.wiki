@@ -106,3 +106,35 @@
 ![Comprobación de instalación de Python](https://github.com/JonathanGuayllas/Taller0001/blob/main/Python8.png?raw=true)
 
 ### Instalación de SublimeText
+
+**1.** Ingresamos a https://www.sublimetext.com/ y damos en click en **Download For Windows**
+
+![Sublime Text página de inicio](https://github.com/JonathanGuayllas/Taller0001/blob/main/Text1.png?raw=true)
+
+**2.** Iniciamos el archivo descargado
+
+![Programa descargado Sublime Text](https://github.com/JonathanGuayllas/Taller0001/blob/main/Text2.png?raw=true)
+
+**3.** En el recuadro podemos elegir la ruta de instalación del programa, una vez elegido donde se instalara damos click en **Next**
+
+![Instalador de Symple Text](https://github.com/JonathanGuayllas/Taller0001/blob/main/Text3.png?raw=true)
+
+**4.** Seleccionamos el **recuadro** y damos click en **Next** 
+
+![Instalador de Symple Text](https://github.com/JonathanGuayllas/Taller0001/blob/main/Text4.png?raw=true)
+
+**5.** En esta ventana damos click en **Install** y empezara la instalación automáticamente 
+
+![Ventana final del instalador de Sublime Text](https://github.com/JonathanGuayllas/Taller0001/blob/main/Text5.png?raw=true)
+
+**6.** Damos click en **Finish** y el programa estara instalado }
+
+![Finalización de la instalación de Sublime Text](https://github.com/JonathanGuayllas/Taller0001/blob/main/Text6.png?raw=true)
+
+**7.** Para comprobar que este instalado usamos la tecla **Windows** y buscamos el programa **Sublime Text** 
+
+![Sublime Text en Windows](https://github.com/JonathanGuayllas/Taller0001/blob/main/Text7.png?raw=true)
+
+**8.** Abrimos el programa y comprobamos que funcione correctamente
+
+![Sublime Text abierto ](https://github.com/JonathanGuayllas/Taller0001/blob/main/Text9.png?raw=true) 
