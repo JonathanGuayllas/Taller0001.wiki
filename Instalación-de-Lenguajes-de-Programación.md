@@ -73,4 +73,36 @@
 
 ### Instalación de Python
 
+**1.** Ingresamos a https://www.python.org/downloads/
+
+![Python página de inicio](https://github.com/JonathanGuayllas/Taller0001/blob/main/Python1.png?raw=true)
+
+**2.** Seleccionamos la versión de Python que necesitemos 
+
+![Seleccionando la versión de Pythone](https://github.com/JonathanGuayllas/Taller0001/blob/main/Python2.png?raw=true)
+
+**3.** Descargamos el archivo recomendado para nuestro sistema operativo y lo iniciamos
+
+![Descargando Python](https://github.com/JonathanGuayllas/Taller0001/blob/main/Python3.png?raw=true)
+
+**4.** Verificamos que las dos casillas estén marcadas y damos click en **Install Now**
+
+![Instalador de Python](https://github.com/JonathanGuayllas/Taller0001/blob/main/Python4.png?raw=true)
+
+**5.** Comenzara la instalación automática del programa
+
+![Python instalación automática](https://github.com/JonathanGuayllas/Taller0001/blob/main/Python5.png?raw=true)
+
+**6.** Cerramos el instalador dando click en **Close**
+
+![Instalación de Python finalizada](https://github.com/JonathanGuayllas/Taller0001/blob/main/Python6.png?raw=true)
+
+**7.** Con la tecla **Windows** abrimos un **cmd** para comprobar la instalación de Python
+
+![Abrir un cmd](https://github.com/JonathanGuayllas/Taller0001/blob/main/Python7.png?raw=true)
+
+**8.** En el **cmd** abierto escribimos **Python** y si se instaló correctamente el programa, saldrá la respectiva versión instalada
+
+![Comprobación de instalación de Python](https://github.com/JonathanGuayllas/Taller0001/blob/main/Python8.png?raw=true)
+
 ### Instalación de SublimeText
