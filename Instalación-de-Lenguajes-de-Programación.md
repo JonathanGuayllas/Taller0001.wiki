@@ -11,11 +11,11 @@
 
 ![Imagen de Java 17 descargado](https://github.com/JonathanGuayllas/Taller0001/blob/main/Java1.png?raw=true)
 
-**3.** Abrimos el archivo descargado y aceptamos lo que nos pide el instalador, haciendo click en **next**
+**3.** Abrimos el archivo descargado y aceptamos lo que nos pide el instalador, haciendo click en **Next**
 
 ![Ventana de instalación de Java](https://github.com/JonathanGuayllas/Taller0001/blob/main/Java2.png?raw=true)
 
-**4.** En esta ventana podemos elegir la ruta de instalación de java dando click en **change**, una vez elegido donde se instalara, damos click en **next**
+**4.** En esta ventana podemos elegir la ruta de instalación de java dando click en **Change**, una vez elegido donde se instalara el programa, damos click en **Next**
 
 ![Ventana de instalación dos de Java](https://github.com/JonathanGuayllas/Taller0001/blob/main/Java3.png?raw=true)
 
@@ -23,7 +23,7 @@
 
 ![Instalación automática de Java](https://github.com/JonathanGuayllas/Taller0001/blob/main/Java4.png?raw=true)
 
-**6.** Para finalizar la instalación damos click en **close** y el programa de Java estará instalado correctamente
+**6.** Para finalizar la instalación damos click en **Close** y el programa de Java estará instalado correctamente
 
 ![Instalación completa de Java](https://github.com/JonathanGuayllas/Taller0001/blob/main/Java5.png?raw=true)
 
@@ -37,7 +37,7 @@
 
 ![Descarga del instalador NetBeans](https://github.com/JonathanGuayllas/Taller0001/blob/main/Net2.png?raw=true)
 
-**3.** Damos click en **next** siguiendo las instrucciones del instalador
+**3.** Damos click en **Next** siguiendo las instrucciones del instalador
 
 ![Ventana del instalador NetBeans](https://github.com/JonathanGuayllas/Taller0001/blob/main/Net3.png?raw=true)
 
@@ -45,7 +45,7 @@
 
 ![Términos y condiciones NetBeans](https://github.com/JonathanGuayllas/Taller0001/blob/main/Net4.png?raw=true)
 
-**5.** Seleccionamos en el primer recuadro donde se instalara la aplicación, en el segundo recuadro seleccionamos la versión de java deseada en caso de tener varias y en caso de que no aparezca ninguna reinstalar java
+**5.** Seleccionamos en el primer recuadro donde se instalara el programa, en el segundo recuadro seleccionamos la versión de java deseada en caso de tener varias y en caso de que no aparezca ninguna se debería reinstalar Java
 
 ![NetBeans recuadros de instalación ](https://github.com/JonathanGuayllas/Taller0001/blob/main/Ne5.png?raw=true)
 
@@ -61,7 +61,7 @@
 
 ![NetBeans instalado finalmente](https://github.com/JonathanGuayllas/Taller0001/blob/main/Net9.png?raw=true)
 
-**9.** Para asegurarnos que el programa este instalado, usamos la tecla **Windows** y buscamos el programa NetBeans
+**9.** Para asegurarnos que el programa este instalado, usamos la tecla **Windows** y buscamos el programa **NetBeans**
 
 ![Busqueda del programa NetBeans](https://github.com/JonathanGuayllas/Taller0001/blob/main/Net10.png?raw=true)
 
@@ -77,7 +77,7 @@
 
 ![Python página de inicio](https://github.com/JonathanGuayllas/Taller0001/blob/main/Python1.png?raw=true)
 
-**2.** Seleccionamos la versión de Python que necesitemos 
+**2.** Seleccionamos la versión de Python deseada
 
 ![Seleccionando la versión de Pythone](https://github.com/JonathanGuayllas/Taller0001/blob/main/Python2.png?raw=true)
 
