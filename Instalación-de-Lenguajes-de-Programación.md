@@ -45,7 +45,7 @@
 
 ![Términos y condiciones NetBeans](https://github.com/JonathanGuayllas/Taller0001/blob/main/Net4.png?raw=true)
 
-**5.** Seleccionamos en el primer recuadro donde se instalara el programa, en el segundo recuadro seleccionamos la versión de java deseada en caso de tener varias y en caso de que no aparezca ninguna se debería reinstalar Java
+**5.** Seleccionamos en el primer recuadro donde se instalara el programa, en el segundo recuadro seleccionamos la versión de Java deseada en caso de tener varias y en caso de que no aparezca ninguna se debería reinstalar Java
 
 ![NetBeans recuadros de instalación ](https://github.com/JonathanGuayllas/Taller0001/blob/main/Net5.png?raw=true)
 
