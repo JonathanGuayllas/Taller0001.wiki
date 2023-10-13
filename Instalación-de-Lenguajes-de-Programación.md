@@ -127,7 +127,7 @@
 
 ![Ventana final del instalador de Sublime Text](https://github.com/JonathanGuayllas/Taller0001/blob/main/Text5.png?raw=true)
 
-**6.** Damos click en **Finish** y el programa estara instalado }
+**6.** Damos click en **Finish** y el programa estará instalado }
 
 ![Finalización de la instalación de Sublime Text](https://github.com/JonathanGuayllas/Taller0001/blob/main/Text6.png?raw=true)
 
